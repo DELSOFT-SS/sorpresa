@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para mi mejor amiga</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-stack" aria-hidden="true">
+      <div class="bg-layer bg-layer--veil"></div>
+      <div class="bg-layer bg-layer--grain"></div>
+    </div>
+
+    <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+    <main class="stage">
+      <div class="melody-frame">
+        <div class="card-wrap">
+          <div class="card-shell">
+            <div class="card-flip" id="cardFlip">
+              <div class="card-flip__inner">
+                <div class="card-flip__face card-flip__face--front card">
+              <p class="card__kicker">Con todo mi cariño</p>
+
+              <div class="hero-shot">
+                <div class="hero-shot__melody" aria-hidden="true">
+                  <svg
+                    class="melody-svg"
+                    viewBox="0 0 320 300"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <defs>
+                      <linearGradient id="mhPink" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#fdf2f8" />
+                        <stop offset="35%" stop-color="#fbcfe8" />
+                        <stop offset="100%" stop-color="#f472b6" />
+                      </linearGradient>
+                      <linearGradient id="mhEar" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fce7f3" />
+                        <stop offset="100%" stop-color="#f9a8d4" />
+                      </linearGradient>
+                      <linearGradient id="mhBow" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fda4af" />
+                        <stop offset="100%" stop-color="#e11d48" />
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="78" cy="118" rx="44" ry="62" fill="url(#mhEar)" />
+                    <ellipse cx="242" cy="118" rx="44" ry="62" fill="url(#mhEar)" />
+                    <ellipse cx="78" cy="118" rx="28" ry="48" fill="#fff" opacity="0.35" />
+                    <ellipse cx="242" cy="118" rx="28" ry="48" fill="#fff" opacity="0.35" />
+                    <path
+                      fill="url(#mhPink)"
+                      d="M40 155 C40 95 95 48 160 48s120 47 120 107c0 55-35 98-80 118-25 12-55 18-80 18s-55-6-80-18c-45-20-80-63-80-118z"
+                    />
+                    <path
+                      fill="#fff"
+                      opacity="0.2"
+                      d="M100 95 Q160 70 220 95 Q200 130 160 125 Q120 130 100 95z"
+                    />
+                    <ellipse cx="52" cy="108" rx="22" ry="26" fill="url(#mhBow)" />
+                    <ellipse cx="28" cy="112" rx="20" ry="24" fill="url(#mhBow)" />
+                    <circle cx="44" cy="118" r="10" fill="#be123c" />
+                    <g transform="translate(218 92)">
+                      <circle r="6" fill="#fef08a" />
+                      <ellipse cx="0" cy="-12" rx="5" ry="9" fill="#fef9c3" />
+                      <ellipse cx="10" cy="-4" rx="5" ry="9" fill="#fef9c3" transform="rotate(72)" />
+                      <ellipse cx="6" cy="10" rx="5" ry="9" fill="#fef9c3" transform="rotate(144)" />
+                    </g>
+                    <ellipse cx="118" cy="168" rx="14" ry="10" fill="#fda4af" opacity="0.45" />
+                    <ellipse cx="202" cy="168" rx="14" ry="10" fill="#fda4af" opacity="0.45" />
+                  </svg>
+                </div>
+
+                <figure class="photo-spot">
+                  <img
+                    id="friendPhoto"
+                    class="photo-spot__img"
+                    src="assets/tu_y_yo.jpeg"
+                    alt=""
+                    decoding="async"
+                  />
+                </figure>
+              </div>
+
+              <h1 class="card__title">Para mi mejor amiga</h1>
+              <p class="card__subtitle">Gracias por estar conmigo</p>
+              <div class="card__divider">
+                <span class="heart-pulse" aria-hidden="true">♥</span>
+              </div>
+              <p class="card__note">
+                Te agradezco por la amistad que me has brindado, por las risas compartidas y por hacer mas amenos mis días.
+              </p>
+                </div>
+
+                <div class="card-flip__face card-flip__face--back">
+                  <div class="card-back__content">
+                    <p class="card-back__ornament" aria-hidden="true">♥ ✦ ♥</p>
+                    <p class="card-back__phrase">
+                      Eres esa amiga que no sabia que necesitaba, pero que ahora agradezco tenerte, eres importante para mi, asi como espero serlo para ti, no importa las circunstancias, sabes que estare para ti, y sabes que eres una persona increible, debes recordartelo día a dia, te quiero mi carbon🤎 
+
+                    </p>
+                    <p class="card-back__sub">De tu carbon.</p>
+                    <img src="assets/melody.png" alt="my_melody" class="img_m">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
